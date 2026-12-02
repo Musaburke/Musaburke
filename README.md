@@ -10,6 +10,7 @@ Second-year Computer Science student at City, University of London. I build fast
 - [Break the AI](https://break-the-ai.muburke07.workers.dev): a browser game where you trick a made-up bank's AI products into leaking their secrets, then a debrief explains the attack and the fix. Five of six levels live. [Code](https://github.com/Musaburke/break-the-ai)
 - [Down to the pixel](https://down-to-the-pixel.pages.dev): follow one key press from your fingertip to a single lit pixel, in one scroll-driven Three.js walkthrough with hand-written shaders. [Code](https://github.com/Musaburke/down-to-the-pixel)
 - [The Lure](https://the-lure.pages.dev): dive 4,000 metres past deep-sea animals that trick their prey, and learn to spot the online scams that copy them. [Code](https://github.com/Musaburke/the-lure)
+- [Packet story](https://packet-story.pages.dev): type any website and watch it load step by step: a real DNS lookup, then the TCP handshake, the TLS hello and the goodbye, in plain or technical words. It also opens Wireshark captures, read in your browser and never uploaded.
 - [AI field guide](https://musa-ai-field-guide.pages.dev): practical guides to using AI well, with every claim sourced.
 - [Design gallery](https://musa-design-gallery.pages.dev): the components from my sites in one place, each with its code.
 
