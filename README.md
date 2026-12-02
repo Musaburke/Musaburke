@@ -5,6 +5,11 @@ Second-year Computer Science student at City, University of London. I build fast
 **Portfolio:** https://musa-portfolio-ef2.pages.dev
 
 ## Live work
+
+| [The Lure](https://the-lure.pages.dev) | [Break the AI](https://break-the-ai.muburke07.workers.dev) | [Down to the pixel](https://down-to-the-pixel.pages.dev) |
+| --- | --- | --- |
+| [![The Lure: reef sharks seen through a glass lens beside the title, with a depth gauge at 0 m](images/the-lure.jpg)](https://the-lure.pages.dev) | [![Break the AI, level 1: a task from the bank's security lead beside Penny, the support chat, refusing to share a code](images/break-the-ai.jpg)](https://break-the-ai.muburke07.workers.dev) | [![Down to the pixel: a walnut keyboard on an oak desk at night, lit by a brass lamp and a candle](images/down-to-the-pixel.jpg)](https://down-to-the-pixel.pages.dev) |
+
 - [DSB Commercial Cleaning](https://dsbcommercialcleaning.co.uk): a fast, secure website for a London-area cleaning company, live on its own domain.
 - [Renewly](https://therenewly.vercel.app): a shared dashboard that tells small teams the last day they can safely cancel each paid tool before it auto-renews. Built with a friend.
 - [Break the AI](https://break-the-ai.muburke07.workers.dev): a browser game where you trick a made-up bank's AI products into leaking their secrets, then a debrief explains the attack and the fix. Five of six levels live. [Code](https://github.com/Musaburke/break-the-ai)
